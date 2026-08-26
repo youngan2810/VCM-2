@@ -1,0 +1,15 @@
+# Install PyTorch/torchvision matching your CUDA runtime separately.
+# Minimum runtime dependencies for DCVC-RT training + YOLOv5 v7 model loading.
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.0
+tqdm>=4.66
+matplotlib>=3.8
+PyYAML>=6.0
+requests>=2.31
+pandas>=2.0
+opencv-python-headless>=4.8
+psutil>=5.9
+thop>=0.1.1
+# YOLOv5 v7 still imports pkg_resources in some environments.
+setuptools<81

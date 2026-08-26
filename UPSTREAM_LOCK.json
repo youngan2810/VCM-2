@@ -1,0 +1,17 @@
+{
+  "dcvc_rt": {
+    "source": "bundled under ./dcvc_rt",
+    "upstream_repository": "https://github.com/microsoft/DCVC.git",
+    "reference_commit": "819c219",
+    "project_lineage": "uetot1/bla commit 8176a1cdc23d2ac18fa7f743a8429b04e94e0bb2",
+    "license": "MIT",
+    "training_execution": "autograd-safe PyTorch path only"
+  },
+  "yolov5": {
+    "repository": "https://github.com/ultralytics/yolov5.git",
+    "commit": "915bbf294bb74c859f0b41f1c23bc395014ea679",
+    "release": "v7.0",
+    "frontend_layers": [0, 1, 2, 3, 4]
+  },
+  "checkpoints": "Official DCVC-RT and YOLO weights are not committed to GitHub."
+}
